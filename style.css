@@ -1,4 +1,57 @@
 footer {
-  color: white;
+  color: rgb(179, 179, 179);
   background-color: #252641;
+}
+.software h2 {
+  text-align: center;
+}
+.software .sp1 {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+.software li {
+  width: 28.125rem;
+}
+
+.software h2 span {
+  color: aqua;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.Iconi {
+  width: 4.16rem;
+  height: 4.16rem;
+  background-color: #b60db6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  padding: 1rem;
+}
+.Iconc {
+  width: 4.16rem;
+  height: 4.16rem;
+  background-color: #00cbb8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  padding: 1rem;
+}
+.Iconu {
+  width: 4.16rem;
+  height: 4.16rem;
+  background-color: #29b9e7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  padding: 1rem;
+}
+.software li h3 {
+  font-weight: medium;
+  font-size: 1.875rem;
 }
